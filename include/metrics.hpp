@@ -4,6 +4,8 @@
 
 namespace vf {
 
+    enum class Metric { Euclidean, Dot, Cosine };
+    
     inline float euclid_dist_sqr(const float* a, const float* b, std::size_t dim) {
         float euclid = 0;
         for(std::size_t i = 0 ; i < dim ; i++){
